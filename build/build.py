@@ -260,7 +260,7 @@ html = f"""<!doctype html>
       <div class="wrap contact-grid">
         <div>{tx('contact.h', 'h2')}{tx('contact.p', 'p')}
           <dl class="reach">
-            <dt data-i18n="c.email">Email</dt><dd><a href="mailto:Kumaravel@ddpm.com.my">Kumaravel@ddpm.com.my</a></dd>
+            <dt data-i18n="c.email">Email</dt><dd><a href="mailto:Info@ddpm.com.my">Info@ddpm.com.my</a></dd>
             <dt data-i18n="c.phone">Phone</dt><dd><a href="tel:+60139212425">+60 13-921 2425</a></dd>
             <dt data-i18n="c.office">Office</dt><dd>No 14, Jalan Berlian 14,<br>Taman Berlian SG, Jelok,<br>43000 Kajang, Selangor, Malaysia</dd>
           </dl>
